@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "updated": "2026-06-30",
+  "questions": [
+    {
+      "id": "remote-gk-001",
+      "question": "उदाहरण: नेपालको संविधान २०७२ कुन मितिमा जारी भयो?",
+      "options": ["२०७२ असोज ३", "२०७२ कार्तिक ३", "२०७० असोज ३", "२०७५ असोज ३"],
+      "answer": 0,
+      "explanation": "नेपालको वर्तमान संविधान २०७२ असोज ३ गते जारी भएको हो।",
+      "subject": "constitution",
+      "post": ["nayab-subba", "kharidar"],
+      "difficulty": "easy",
+      "tags": ["frequently-asked"]
+    }
+  ],
+  "currentAffairs": [
+    {
+      "id": "remote-ca-001",
+      "title": "उदाहरण: यो लाइन GitHub को content.json बाट आएको हो।",
+      "category": "nepal",
+      "date": "2083-03-16",
+      "source": "Admin",
+      "source_url": "https://psc.gov.np",
+      "is_important": true
+    }
+  ]
+}
